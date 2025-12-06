@@ -1,0 +1,162 @@
+*{
+	box-sizing:border-box;
+}
+
+header{
+	background: url(../images/purple_header.jpg.webp);
+	height: 267px;
+	text-align: center;
+	background-size: cover;
+	border: solid;
+	border-color: purple;
+}
+
+header h1{
+	font-size: 5em;
+	color: purple;
+	margin: 0px 0px 0px 0px;
+	padding-top: 30px;
+	font-family: "Limelight", sans-serif;
+	
+}
+
+header h2{
+	color: darkorchid;
+	font-size: 3em;
+	margin: 50px 0px 0px 0px;
+	font-family: "Limelight", sans-serif;
+	font-weight: normal;
+}
+
+body{
+	background-color: #e8ddfa;
+}
+
+h3{
+	font-family: "Limelight", sans-serif;
+	font-weight: normal;
+}
+
+.main.supporting h3{
+	font-size: 1.5em;
+	text-align: center;
+}
+
+.preamble h3{
+	font-size: 1.5em;
+	text-align: center;
+}
+
+.participation{
+	clear: both;
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+	background-image: linear-gradient(to bottom, #e8ddfa,  #fecedf, #e8ddfa);
+	margin: 10px;
+}
+
+.summary{
+	width: 500px;
+	margin: auto;
+	font-size: 2em;
+	text-align: center;
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+}
+
+
+.preamble{
+	background: url(../images/dots.png) no-repeat right center;
+	background-size: 20px;
+	float: left;
+	width: 50%;
+	padding-left: 10px;
+	padding-right: 60px;
+	margin: auto;
+	text-align: center;
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+}
+
+.explanation{
+	float: right;
+	width: 50%;
+	padding-left: 60px;
+	padding-right: 10px;
+	text-align: center;
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+}
+
+a{
+	color: purple;
+	text-decoration: none;
+}
+
+.sidebar{
+	background-color: #fecedf;
+	column-count: 2;
+	column-width: 200px;
+	column-fill: auto;
+	height: 250px;
+	padding-top: 10px;
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+	list-style-type: none;
+}
+
+.sidebar a{
+	text-decoration: none;
+	color: purple;
+}
+
+.benefits{
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+	background-color: #fecedf;
+	background-image: linear-gradient(to bottom, #e8ddfa,  #fecedf, #e8ddfa);
+	margin: 10px;
+}
+
+.requirements{
+	font-family: "Lexend Deca", sans-serif;
+	font-weight: 300;
+	background-image: linear-gradient(to bottom, #e8ddfa,  #fecedf, #e8ddfa);
+	margin: 10px;
+}
+
+footer{
+	background-image: url(../images/purple_header.jpg.webp);
+	text-align: center;
+	padding: 25px;
+	background-size: cover;
+	width: 100%;
+	font-family: "Limelight", sans-serif;
+	font-size: 2em;
+	font-weight: 300;
+	border: solid;
+	border-color: purple;
+}
+
+footer a{
+	padding: 50px;
+}
+
+@media screen and (max-width:700px) {
+header{
+	font-size: 60%;
+}
+.preamble, .explanation{
+	float: none;
+	background-image: none;
+	padding: 5px;
+	margin: auto;
+}
+footer a{
+	font-size: 50%;
+	padding: 5px;
+}
+.sidebar{
+	height: auto;
+}
+}
